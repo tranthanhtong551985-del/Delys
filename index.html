@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090b18">
+<meta name="description" content="Chính sách quyền riêng tư của Delysra: Diamond Crossing, được vận hành bởi EnestStudio.">
+<title>Privacy Protocol — Delysra: Diamond Crossing</title>
+<style>
+:root{
+  --bg:#080a16;--panel:#10142a;--panel2:#151b35;--line:rgba(139,157,255,.18);
+  --text:#edf0ff;--muted:#a4accd;--cyan:#58f2e3;--purple:#9b7cff;--pink:#ff70c8;
+  --gold:#ffd978;--shadow:0 18px 55px rgba(0,0,0,.35);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:92px}
+body{margin:0;background:
+ radial-gradient(ellipse at 12% 0%,rgba(91,73,190,.20),transparent 38%),
+ radial-gradient(ellipse at 92% 12%,rgba(40,191,183,.12),transparent 32%),var(--bg);
+ color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.7}
+a{color:var(--cyan);text-decoration:none}a:hover{text-decoration:underline}
+.topbar{position:sticky;top:0;z-index:10;background:rgba(8,10,22,.86);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+.topbar-inner{max-width:1180px;margin:auto;padding:14px 22px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{display:flex;align-items:center;gap:12px;font-weight:900;letter-spacing:.08em;font-size:.86rem}
+.logo{width:38px;height:38px;border-radius:12px;display:grid;place-items:center;color:#08111b;font-size:20px;background:linear-gradient(135deg,var(--cyan),var(--purple));box-shadow:0 0 25px #58f2e355}
+.brand small{display:block;color:var(--muted);font-weight:600;letter-spacing:.12em;font-size:.62rem}
+.top-actions{display:flex;gap:10px;align-items:center}
+.pill{border:1px solid var(--line);background:#12172c;color:var(--text);padding:8px 13px;border-radius:999px;font-size:.78rem;font-weight:750}
+.pill.status{border-color:#58f2e366;color:var(--cyan)}
+.hero{max-width:1180px;margin:auto;padding:76px 22px 46px;position:relative}
+.eyebrow{color:var(--cyan);font-size:.76rem;font-weight:900;letter-spacing:.2em;text-transform:uppercase}
+h1{font-size:clamp(2.5rem,7vw,5.7rem);line-height:.98;letter-spacing:-.065em;margin:18px 0 20px;max-width:850px}
+h1 span{background:linear-gradient(90deg,var(--cyan),#a99aff 55%,var(--pink));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{color:var(--muted);font-size:1.08rem;max-width:720px}
+.hero-meta{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.hero-meta span{border:1px solid var(--line);background:#11152b;padding:8px 13px;border-radius:8px;color:#c8cdef;font-size:.8rem}
+.hero-meta b{color:var(--gold)}
+.layout{max-width:1180px;margin:0 auto;padding:0 22px 80px;display:grid;grid-template-columns:270px minmax(0,1fr);gap:24px;align-items:start}
+.sidebar{position:sticky;top:84px;background:rgba(16,20,42,.82);border:1px solid var(--line);border-radius:18px;padding:18px;box-shadow:var(--shadow)}
+.sidebar h3{margin:0 0 12px;font-size:.72rem;color:var(--muted);letter-spacing:.16em;text-transform:uppercase}
+.nav{display:grid;gap:5px}
+.nav a{color:#b9c1e3;padding:9px 10px;border-radius:9px;font-size:.84rem;transition:.2s}
+.nav a:hover,.nav a.active{background:linear-gradient(90deg,#58f2e31c,#9b7cff1c);color:var(--cyan);text-decoration:none}
+.sidebar-note{margin-top:18px;padding:13px;border-radius:12px;background:#58f2e30d;border:1px solid #58f2e326;color:var(--muted);font-size:.78rem}
+.content{min-width:0}
+.section{background:linear-gradient(145deg,rgba(20,25,51,.96),rgba(13,17,36,.96));border:1px solid var(--line);border-radius:18px;padding:28px;margin-bottom:16px;box-shadow:var(--shadow);position:relative;overflow:hidden}
+.section:before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:linear-gradient(var(--cyan),var(--purple));opacity:.8}
+.section-head{display:flex;gap:15px;align-items:flex-start;margin-bottom:14px}
+.num{flex:0 0 42px;height:42px;border-radius:12px;display:grid;place-items:center;background:#58f2e315;border:1px solid #58f2e34a;color:var(--cyan);font-weight:900;font-size:.8rem}
+h2{font-size:1.25rem;line-height:1.3;margin:2px 0 0;letter-spacing:-.02em}
+.section p{color:#c1c8e4;margin:12px 0}
+.section ul{padding-left:22px;color:#c1c8e4;margin:12px 0}
+.section li{padding:4px 0}
+.section li::marker{color:var(--cyan)}
+.callout{border:1px solid #9b7cff44;background:#9b7cff0d;padding:14px 16px;border-radius:12px;margin-top:15px;color:#d8d2ff}
+.email-card{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;padding:16px;border:1px solid #58f2e34d;background:#58f2e30c;border-radius:13px;margin-top:15px}
+.email-card strong{display:block;color:var(--cyan);font-size:1rem;overflow-wrap:anywhere}
+.copy{border:0;border-radius:9px;padding:9px 13px;background:linear-gradient(110deg,var(--cyan),#9d9aff);color:#07111b;font-weight:900;cursor:pointer}
+.copy:hover{filter:brightness(1.08);transform:translateY(-1px)}
+.footer{border-top:1px solid var(--line);text-align:center;padding:28px 20px 40px;color:#818bad;font-size:.8rem}
+.footer b{color:#cbd3f6}
+.progress{height:3px;background:#171c35}.progress span{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--cyan),var(--purple),var(--pink))}
+@media(max-width:850px){.layout{grid-template-columns:1fr}.sidebar{position:relative;top:auto}.nav{grid-template-columns:repeat(2,minmax(0,1fr))}.hero{padding-top:52px}}
+@media(max-width:520px){.topbar-inner{padding:11px 15px}.brand{font-size:.72rem}.top-actions .pill:first-child{display:none}.hero{padding:45px 17px 32px}.layout{padding:0 14px 55px}.section{padding:21px 18px}.nav{grid-template-columns:1fr 1fr}.section-head{gap:11px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="progress"><span id="progressBar"></span></div>
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand"><div class="logo">◇</div><div>ENESTSTUDIO<small>PLAYER TRUST CENTER</small></div></div>
+    <div class="top-actions"><span class="pill">DELYSRA: DIAMOND CROSSING</span><span class="pill status">● POLICY ACTIVE</span></div>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="eyebrow">PLAYER DATA • TRANSPARENCY • CONTROL</div>
+  <h1>PRIVACY <span>PROTOCOL</span></h1>
+  <p class="lead">Chính sách quyền riêng tư này giải thích cách thông tin được thu thập, sử dụng, lưu giữ và bảo vệ khi bạn sử dụng <b>Delysra: Diamond Crossing</b> cùng các dịch vụ liên quan do EnestStudio vận hành.</p>
+  <div class="hero-meta">
+    <span>Ứng dụng: <b>Delysra: Diamond Crossing</b></span>
+    <span>Đơn vị cung cấp: <b>EnestStudio</b></span>
+    <span>Hiệu lực: <b>14/12/2026</b></span>
+  </div>
+</section>
+
+<main class="layout">
+  <aside class="sidebar">
+    <h3>Điều hướng hồ sơ</h3>
+    <nav class="nav" id="nav">
+      <a href="#overview">Tổng quan</a>
+      <a href="#collection">Thu thập dữ liệu</a>
+      <a href="#tracking">Cookies & SDK</a>
+      <a href="#rights">Quyền của bạn</a>
+      <a href="#california">California (CCPA/CPRA)</a>
+      <a href="#third-party">Bên thứ ba</a>
+      <a href="#transfers">Chuyển dữ liệu quốc tế</a>
+      <a href="#disclosure">Tiết lộ thông tin</a>
+      <a href="#optout">Từ chối thu thập</a>
+      <a href="#retention">Lưu giữ dữ liệu</a>
+      <a href="#children">Trẻ em</a>
+      <a href="#security">Bảo mật</a>
+      <a href="#breach">Thông báo vi phạm</a>
+      <a href="#changes">Thay đổi chính sách</a>
+      <a href="#consent">Sự đồng ý</a>
+      <a href="#contact">Liên hệ</a>
+    </nav>
+    <div class="sidebar-note">✦ <b>Quyền kiểm soát thuộc về bạn.</b><br>Hãy xem các mục bên dưới để biết dữ liệu nào có thể được xử lý và cách gửi yêu cầu của bạn.</div>
+  </aside>
+
+  <div class="content">
+    <section class="section" id="overview">
+      <div class="section-head"><div class="num">00</div><h2>Tổng quan</h2></div>
+      <p>Chính sách quyền riêng tư này áp dụng cho ứng dụng di động <b>Delysra: Diamond Crossing</b> và mọi dịch vụ liên quan do <b>EnestStudio</b> vận hành (gọi chung là “Ứng dụng”). Trong chính sách này, EnestStudio được gọi là “Nhà cung cấp dịch vụ”.</p>
+    </section>
+
+    <section class="section" id="collection">
+      <div class="section-head"><div class="num">01</div><h2>Thu thập và sử dụng thông tin</h2></div>
+      <p>Ứng dụng thu thập thông tin khi bạn tải xuống và sử dụng. Thông tin này có thể bao gồm:</p>
+      <ul>
+        <li>Địa chỉ Giao thức Internet (IP) của thiết bị.</li>
+        <li>Các trang trong Ứng dụng mà bạn truy cập, thời gian và ngày truy cập, cũng như thời lượng bạn ở trên những trang đó.</li>
+        <li>Thời gian bạn sử dụng Ứng dụng.</li>
+        <li>Hệ điều hành di động mà bạn sử dụng.</li>
+      </ul>
+      <p>Để mang lại trải nghiệm tốt hơn khi sử dụng Ứng dụng, Nhà cung cấp dịch vụ có thể yêu cầu bạn cung cấp một số thông tin nhận dạng cá nhân. Thông tin được yêu cầu sẽ được lưu giữ và sử dụng như mô tả trong chính sách quyền riêng tư này.</p>
+      <p>Nhà cung cấp dịch vụ cũng có thể sử dụng thông tin bạn cung cấp để gửi thông tin quan trọng, thông báo bắt buộc và, khi pháp luật cho phép, các nội dung tiếp thị.</p>
+    </section>
+
+    <section class="section" id="tracking">
+      <div class="section-head"><div class="num">02</div><h2>Cookies và công nghệ theo dõi</h2></div>
+      <p>Ứng dụng hoặc các SDK của bên thứ ba có thể sử dụng cookies, SDK, pixel và các công nghệ tương tự để hỗ trợ chức năng, phân tích hoặc cung cấp dịch vụ.</p>
+      <p>Khi pháp luật hiện hành yêu cầu, Nhà cung cấp dịch vụ sẽ xin sự đồng ý trước khi sử dụng các công nghệ theo dõi không thiết yếu.</p>
+    </section>
+
+    <section class="section" id="rights">
+      <div class="section-head"><div class="num">03</div><h2>Quyền của bạn</h2></div>
+      <p>Bạn có thể yêu cầu truy cập, chỉnh sửa hoặc xóa dữ liệu cá nhân mà Nhà cung cấp dịch vụ đang nắm giữ. Nếu việc xử lý dựa trên sự đồng ý, bạn cũng có thể rút lại sự đồng ý đó.</p>
+      <p>Để thực hiện các quyền này hoặc rút lại sự đồng ý, hãy liên hệ qua địa chỉ email:</p>
+      <div class="email-card"><div><small>ĐẦU MỐI QUYỀN RIÊNG TƯ</small><strong>tranthanhtong551985@gmail.com</strong></div><button class="copy" data-copy="tranthanhtong551985@gmail.com">Sao chép email</button></div>
+    </section>
+
+    <section class="section" id="california">
+      <div class="section-head"><div class="num">04</div><h2>Quyền riêng tư tại California (CCPA/CPRA)</h2></div>
+      <p>Nếu bạn là cư dân California, bạn có các quyền sau:</p>
+      <ul>
+        <li>Quyền được biết thông tin cá nhân nào đang được thu thập.</li>
+        <li>Quyền yêu cầu xóa thông tin cá nhân.</li>
+        <li>Quyền từ chối việc bán hoặc chia sẻ thông tin cá nhân.</li>
+        <li>Quyền không bị phân biệt đối xử khi thực hiện các quyền riêng tư của mình.</li>
+      </ul>
+      <p>Để thực hiện các quyền theo CCPA/CPRA, vui lòng liên hệ Nhà cung cấp dịch vụ qua email <a href="mailto:tranthanhtong551985@gmail.com">tranthanhtong551985@gmail.com</a>.</p>
+    </section>
+
+    <section class="section" id="third-party">
+      <div class="section-head"><div class="num">05</div><h2>Quyền truy cập của bên thứ ba</h2></div>
+      <p>Chỉ dữ liệu tổng hợp, đã được ẩn danh mới được định kỳ truyền đến các dịch vụ bên ngoài nhằm hỗ trợ Nhà cung cấp dịch vụ cải thiện Ứng dụng và dịch vụ của mình.</p>
+      <p>Nhà cung cấp dịch vụ có thể chia sẻ thông tin của bạn với bên thứ ba theo những cách được mô tả trong tuyên bố quyền riêng tư này.</p>
+      <p>Ứng dụng sử dụng các dịch vụ của bên thứ ba; các đơn vị này có chính sách quyền riêng tư riêng về cách xử lý dữ liệu.</p>
+      <p><b>Dịch vụ bên thứ ba được nêu trong chính sách:</b></p>
+      <ul><li>Google Play Services</li></ul>
+      <p>Bạn nên xem chính sách quyền riêng tư của các nhà cung cấp bên thứ ba để biết thêm về cách họ xử lý dữ liệu.</p>
+    </section>
+
+    <section class="section" id="transfers">
+      <div class="section-head"><div class="num">06</div><h2>Chuyển dữ liệu quốc tế</h2></div>
+      <p>Nhà cung cấp dịch vụ hoặc các nhà cung cấp dịch vụ bên thứ ba có thể chuyển dữ liệu cá nhân đến các quốc gia nằm ngoài quốc gia cư trú của bạn, bao gồm cả các quốc gia ngoài Khu vực Kinh tế Châu Âu (EEA).</p>
+      <p>Khi luật hiện hành yêu cầu biện pháp bảo vệ đối với việc chuyển dữ liệu quốc tế, Nhà cung cấp dịch vụ sẽ sử dụng các cơ chế phù hợp, có thể bao gồm:</p>
+      <ul>
+        <li>Điều khoản Hợp đồng Tiêu chuẩn (SCC) được Ủy ban Châu Âu phê duyệt.</li>
+        <li>Quyết định về mức độ bảo vệ đầy đủ hoặc các cơ chế chuyển dữ liệu khác được pháp luật công nhận.</li>
+        <li>Sự đồng ý của bạn, trong trường hợp được yêu cầu và pháp luật cho phép.</li>
+      </ul>
+      <p>Luật bảo vệ dữ liệu tại các quốc gia khác có thể khác với luật tại nơi bạn sinh sống. Khi pháp luật yêu cầu, Nhà cung cấp dịch vụ sẽ áp dụng các biện pháp bảo vệ phù hợp và xin mọi sự đồng ý cần thiết cho việc chuyển dữ liệu.</p>
+    </section>
+
+    <section class="section" id="disclosure">
+      <div class="section-head"><div class="num">07</div><h2>Các trường hợp tiết lộ thông tin</h2></div>
+      <p>Nhà cung cấp dịch vụ có thể tiết lộ Thông tin do người dùng cung cấp và Thông tin được thu thập tự động trong các trường hợp sau:</p>
+      <ul>
+        <li>Khi pháp luật yêu cầu, chẳng hạn để tuân thủ trát đòi hầu tòa hoặc quy trình pháp lý tương tự.</li>
+        <li>Khi Nhà cung cấp dịch vụ tin tưởng một cách thiện chí rằng việc tiết lộ là cần thiết để bảo vệ quyền của mình, bảo vệ sự an toàn của bạn hoặc người khác, điều tra gian lận hoặc phản hồi yêu cầu của cơ quan chính phủ.</li>
+        <li>Cho các nhà cung cấp dịch vụ đáng tin cậy làm việc thay mặt Nhà cung cấp dịch vụ, không sử dụng độc lập thông tin được chia sẻ và đã đồng ý tuân thủ các quy tắc trong tuyên bố quyền riêng tư này.</li>
+      </ul>
+    </section>
+
+    <section class="section" id="optout">
+      <div class="section-head"><div class="num">08</div><h2>Quyền từ chối thu thập thông tin</h2></div>
+      <p>Bạn có thể ngừng việc thu thập thêm thông tin từ thiết bị di động bằng cách gỡ cài đặt Ứng dụng.</p>
+      <div class="callout">Lưu ý: Gỡ cài đặt sẽ ngăn Ứng dụng tiếp tục thu thập dữ liệu từ thiết bị của bạn, nhưng không tự động xóa thông tin đã được truyền trước đó đến Nhà cung cấp dịch vụ hoặc bên thứ ba.</div>
+      <p>Để yêu cầu xóa dữ liệu cá nhân, rút lại sự đồng ý hoặc thực hiện bất kỳ quyền nào của bạn, hãy liên hệ <a href="mailto:tranthanhtong551985@gmail.com">tranthanhtong551985@gmail.com</a>.</p>
+    </section>
+
+    <section class="section" id="retention">
+      <div class="section-head"><div class="num">09</div><h2>Chính sách lưu giữ dữ liệu</h2></div>
+      <p>Nhà cung cấp dịch vụ lưu giữ dữ liệu cá nhân dựa trên mức độ cần thiết cho các mục đích đã nêu:</p>
+      <ul>
+        <li><b>Dữ liệu do người dùng cung cấp:</b> được lưu trong thời gian bạn sử dụng Ứng dụng và thêm 12 tháng sau đó, trừ khi pháp luật yêu cầu thời gian lưu lâu hơn.</li>
+        <li><b>Dữ liệu được thu thập tự động:</b> được lưu tối đa 24 tháng kể từ ngày thu thập, trừ khi cần lưu lâu hơn để tuân thủ pháp luật.</li>
+        <li><b>Dữ liệu tổng hợp và ẩn danh:</b> được lưu vô thời hạn vì không còn nhận dạng được bạn.</li>
+        <li><b>Dữ liệu cần thiết để tuân thủ pháp luật:</b> được lưu trong thời hạn mà pháp luật hiện hành yêu cầu.</li>
+      </ul>
+      <p>Bạn có thể yêu cầu xóa dữ liệu cá nhân, tùy thuộc vào nghĩa vụ lưu giữ theo pháp luật. Nếu muốn Nhà cung cấp dịch vụ xóa Dữ liệu do người dùng cung cấp thông qua Ứng dụng, vui lòng liên hệ email bên dưới. Xin lưu ý rằng một số Dữ liệu do người dùng cung cấp có thể cần thiết để Ứng dụng hoạt động đúng chức năng.</p>
+      <div class="email-card"><div><small>YÊU CẦU XÓA DỮ LIỆU</small><strong>tranthanhtong551985@gmail.com</strong></div><button class="copy" data-copy="tranthanhtong551985@gmail.com">Sao chép email</button></div>
+    </section>
+
+    <section class="section" id="children">
+      <div class="section-head"><div class="num">10</div><h2>Trẻ em</h2></div>
+      <p>Ứng dụng không dành cho trẻ em dưới 16 tuổi hoặc dưới độ tuổi cao hơn nếu pháp luật hiện hành quy định. Nhà cung cấp dịch vụ không cố ý yêu cầu dữ liệu từ trẻ em hoặc tiếp thị Ứng dụng cho trẻ em.</p>
+      <p>Trong trường hợp pháp luật yêu cầu sự đồng ý của cha mẹ hoặc người giám hộ, Ứng dụng không предназнач định để sử dụng nếu chưa có sự đồng ý đó. Nhà cung cấp dịch vụ không cố ý thu thập thông tin nhận dạng cá nhân của trẻ em dưới 16 tuổi trái với pháp luật hiện hành.</p>
+      <p>Nếu Nhà cung cấp dịch vụ phát hiện trẻ em đã cung cấp thông tin cá nhân, thông tin đó sẽ được xóa ngay khỏi máy chủ. Nếu bạn là cha mẹ hoặc người giám hộ và biết rằng trẻ đã cung cấp thông tin cá nhân, vui lòng liên hệ <a href="mailto:tranthanhtong551985@gmail.com">tranthanhtong551985@gmail.com</a> để Nhà cung cấp dịch vụ có thể thực hiện các biện pháp cần thiết.</p>
+    </section>
+
+    <section class="section" id="security">
+      <div class="section-head"><div class="num">11</div><h2>Bảo mật</h2></div>
+      <p>Nhà cung cấp dịch vụ quan tâm đến việc bảo vệ tính bảo mật thông tin của bạn. Nhà cung cấp dịch vụ áp dụng các biện pháp bảo vệ về mặt vật lý, điện tử và quy trình nhằm bảo vệ thông tin được xử lý và lưu giữ.</p>
+    </section>
+
+    <section class="section" id="breach">
+      <div class="section-head"><div class="num">12</div><h2>Thông báo vi phạm dữ liệu</h2></div>
+      <p>Nếu xảy ra vi phạm dữ liệu ảnh hưởng đến dữ liệu cá nhân của bạn, Nhà cung cấp dịch vụ sẽ thông báo cho bạn theo các yêu cầu pháp luật hiện hành. Khi được yêu cầu, thông báo sẽ bao gồm thông tin về bản chất của vi phạm và các bước đang được thực hiện để xử lý.</p>
+    </section>
+
+    <section class="section" id="changes">
+      <div class="section-head"><div class="num">13</div><h2>Thay đổi chính sách</h2></div>
+      <p>Nhà cung cấp dịch vụ có thể cập nhật Chính sách quyền riêng tư này theo thời gian. Những thay đổi quan trọng sẽ được thông báo bằng cách đăng chính sách đã cập nhật kèm ngày hiệu lực.</p>
+      <p>Khi pháp luật yêu cầu, Nhà cung cấp dịch vụ sẽ xin sự đồng ý của bạn đối với các thay đổi quan trọng trước khi chúng có hiệu lực.</p>
+      <p>Các phiên bản trước của Chính sách quyền riêng tư sẽ được lưu giữ và cung cấp khi có yêu cầu qua email <a href="mailto:tranthanhtong551985@gmail.com">tranthanhtong551985@gmail.com</a>.</p>
+    </section>
+
+    <section class="section" id="consent">
+      <div class="section-head"><div class="num">14</div><h2>Sự đồng ý của bạn</h2></div>
+      <p>Trong trường hợp việc xử lý dữ liệu dựa trên sự đồng ý, bạn thể hiện sự đồng ý bằng cách chủ động chọn tham gia tính năng hoặc hành động liên quan.</p>
+      <p>Bạn có thể rút lại sự đồng ý bất cứ lúc nào mà không ảnh hưởng đến việc xử lý đã diễn ra trước thời điểm rút lại. Việc xử lý dựa trên các căn cứ hợp pháp khác sẽ được thực hiện như mô tả trong chính sách này.</p>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="section-head"><div class="num">15</div><h2>Liên hệ với chúng tôi</h2></div>
+      <p>Nếu bạn có bất kỳ câu hỏi nào về quyền riêng tư khi sử dụng Ứng dụng hoặc về các hoạt động xử lý thông tin, vui lòng liên hệ Nhà cung cấp dịch vụ qua email:</p>
+      <div class="email-card"><div><small>ENESTSTUDIO • PRIVACY CONTACT</small><strong>tranthanhtong551985@gmail.com</strong></div><button class="copy" data-copy="tranthanhtong551985@gmail.com">Sao chép email</button></div>
+      <p style="margin-top:18px"><b>Chính sách này có hiệu lực từ ngày 14/12/2026.</b></p>
+    </section>
+  </div>
+</main>
+<footer class="footer">
+  <div>◇ <b>ENESTSTUDIO</b> &nbsp;|&nbsp; Delysra: Diamond Crossing</div>
+  <div>Privacy Protocol • Effective 14 December 2026</div>
+  <div style="margin-top:8px">© 2026 EnestStudio. All rights reserved.</div>
+</footer>
+<script>
+const bar=document.getElementById('progressBar');
+function updateProgress(){const max=document.documentElement.scrollHeight-innerHeight;bar.style.width=(max>0?scrollY/max*100:0)+'%'}
+addEventListener('scroll',updateProgress,{passive:true});updateProgress();
+document.querySelectorAll('.copy').forEach(btn=>btn.addEventListener('click',async()=>{
+  const old=btn.textContent;
+  try{await navigator.clipboard.writeText(btn.dataset.copy);btn.textContent='Đã sao chép ✓'}
+  catch(e){btn.textContent=btn.dataset.copy}
+  setTimeout(()=>btn.textContent=old,1800);
+}));
+const links=[...document.querySelectorAll('.nav a')];
+const sections=links.map(a=>document.querySelector(a.getAttribute('href')));
+const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{
+  if(entry.isIntersecting){links.forEach(a=>a.classList.toggle('active',a.getAttribute('href')==='#'+entry.target.id))}
+}),{rootMargin:'-20% 0px -65% 0px'});
+sections.forEach(s=>s&&observer.observe(s));
+</script>
+</body>
+</html>
